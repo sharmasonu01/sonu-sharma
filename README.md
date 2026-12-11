@@ -61,13 +61,6 @@ To start my career as a **SOC Analyst (Tier 1)** where I can apply network secur
 
 Each project shows its current status. Only work marked **Completed** is finished.
 
-| Project | Type | Status | Summary |
-|---|---|---|---|
-| [DNS Tunneling and Detection Tool](https://github.com/sonu-sharma/dns-tunneling-detection) | Group project | ![In Development](https://img.shields.io/badge/Status-In%20Development-00E5FF?style=flat-square) | Detecting DNS tunneling traffic through network-level indicators |
-| [Digital Forensics Labs](https://github.com/sonu-sharma/digital-forensics-labs) | Practical learning | ![In Development](https://img.shields.io/badge/Status-In%20Development-00E5FF?style=flat-square) | Documented forensic exercises and artifact analysis |
-| [SOC Analyst Labs](https://github.com/sonu-sharma/soc-analyst-labs) | Practical learning | ![In Development](https://img.shields.io/badge/Status-In%20Development-00E5FF?style=flat-square) | Monitoring and investigation exercises with written findings |
-| [OSINT Research](https://github.com/sonu-sharma/osint-research) | Ethical research | ![In Development](https://img.shields.io/badge/Status-In%20Development-00E5FF?style=flat-square) | Public-source research exercises, documented methodology |
-| [AI in Cybersecurity](https://github.com/sonu-sharma/ai-in-cybersecurity) | Beginner projects | ![Planned](https://img.shields.io/badge/Status-Planned-6E7681?style=flat-square) | Introductory machine learning applied to security datasets |
 
 ## Certifications and Learning
 
